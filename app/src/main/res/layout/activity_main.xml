@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F4ED"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LUME"
+        android:id="@+id/tvLogo"
+        android:textSize="36sp"
+        android:textColor="#594737"
+        android:fontFamily="serif"
+        android:letterSpacing="0.2"
+        app:layout_constraintVertical_bias="0"
+        android:layout_marginTop="32dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PERFUMES"
+        android:textSize="12sp"
+        android:textColor="#92744D"
+        android:letterSpacing="0.3"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toBottomOf="@id/tvLogo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+<View
+    android:id="@+id/divider"
+    android:layout_width="0dp"
+    android:layout_height="1dp"
+    android:background="#D8C4AD"
+    android:layout_marginTop="16dp"
+    android:layout_marginStart="24dp"
+    android:layout_marginEnd="24dp"
+    app:layout_constraintTop_toBottomOf="@+id/tvSubtitle"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"/>
+ <TextView
+     android:id="@+id/tvCollection"
+     android:layout_width="wrap_content"
+     android:layout_height="wrap_content"
+     android:text="Our Collection"
+     android:textSize="18sp"
+     android:textStyle="bold"
+     android:textColor="#594737"
+     android:layout_marginTop="20dp"
+     android:layout_marginStart="24dp"
+     app:layout_constraintTop_toBottomOf="@+id/divider"
+     app:layout_constraintStart_toStartOf="parent"/>
+
+   <Button
+    android:id="@+id/btnGrid"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Grid"
+    android:textSize="12sp"
+    android:textColor="#FFFFFF"
+    android:backgroundTint="#B59665"
+    android:layout_marginEnd="24dp"
+    app:layout_constraintTop_toTopOf="@+id/tvCollection"
+    app:layout_constraintTop_toBottomOf="@+id/tvCollection"
+    app:layout_constraintEnd_toEndOf="parent"/>
+    <Button
+        android:id="@+id/btnList"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="List"
+        android:textSize="12sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#594737"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintTop_toTopOf="@+id/btnGrid"
+        app:layout_constraintTop_toBottomOf="@+id/btnGrid"
+        app:layout_constraintEnd_toStartOf="@+id/btnGrid"/>
+   <androidx.recyclerview.widget.RecyclerView
+       android:id="@+id/rvPerfumes"
+       android:layout_width="0dp"
+       android:layout_height="0dp"
+       android:layout_marginTop="16dp"
+       android:layout_marginStart="24dp"
+       android:layout_marginEnd="24dp"
+       android:layout_marginBottom="16dp"
+       app:layout_constraintTop_toBottomOf="@+id/btnList"
+       app:layout_constraintStart_toStartOf="parent"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintBottom_toTopOf="@+id/btnAddPerfume"/>
+    <Button
+        android:id="@+id/btnAddPerfume"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="+ Add Perfume"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#594737"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
